@@ -1,0 +1,20 @@
+{
+  "default": {
+    "tags": "@ATSFullFlow",
+    "requireModule": [
+      "ts-node/register"
+    ],
+    "require": [
+      "ATSApplication/Hooks/hooks.ts",
+      "ATSApplication/Support/CustomWorld.ts",
+      "ATSApplication/StepDefination/**/*.ts"
+    ],
+    "paths": [
+      "ATSApplication/FeatureFiles/ATSFullFlow.feature"
+    ],
+    "format": [
+      "progress-bar",
+      "allure-cucumberjs/reporter"
+    ]
+  }
+}

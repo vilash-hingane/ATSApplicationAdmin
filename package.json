@@ -1,0 +1,28 @@
+{
+    "author": "Vilas Hingane",
+    "license": "ISC",
+    "devDependencies": {
+        "@cucumber/cucumber": "^12.9.0",
+        "@playwright/test": "^1.62.1",
+        "@types/node": "^26.2.0",
+        "allure-commandline": "^2.43.0",
+        "allure-playwright": "^3.10.2",
+        "cucumber-html-reporter": "^5.0.2",
+        "playwright": "^1.62.1",
+        "ts-node": "^10.9.2",
+        "typescript": "^5.4.5"
+    },
+    "scripts": {
+        "test": "cucumber-js",
+        "allure:generate": "allure generate allure-results --clean -o allure-report",
+        "allure:open": "allure open allure-report",
+        "allure:serve": "allure serve allure-results"
+    },
+    "keywords": [
+        "playwright",
+        "typescript",
+        "cucumber",
+        "allure"
+    ]
+}
+
